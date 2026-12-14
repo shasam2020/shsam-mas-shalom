@@ -1,0 +1,92 @@
+[22-Sep-2025 04:20:05 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar.php on line 3
+[22-Sep-2025 04:20:05 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar.php on line 4
+[22-Sep-2025 04:20:05 America/Santiago] PHP Warning:  Undefined array key "asunto" in /home/ctchalom/public_html/enviar.php on line 5
+[22-Sep-2025 04:20:05 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar.php on line 6
+[22-Sep-2025 04:20:05 America/Santiago] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/ctchalom/public_html/enviar.php on line 8
+[26-Sep-2025 12:27:58 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar.php on line 3
+[26-Sep-2025 12:27:58 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar.php on line 4
+[26-Sep-2025 12:27:58 America/Santiago] PHP Warning:  Undefined array key "asunto" in /home/ctchalom/public_html/enviar.php on line 5
+[26-Sep-2025 12:27:58 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar.php on line 6
+[26-Sep-2025 12:27:58 America/Santiago] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/ctchalom/public_html/enviar.php on line 8
+[27-Sep-2025 07:04:51 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar.php on line 3
+[27-Sep-2025 07:04:51 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar.php on line 4
+[27-Sep-2025 07:04:51 America/Santiago] PHP Warning:  Undefined array key "asunto" in /home/ctchalom/public_html/enviar.php on line 5
+[27-Sep-2025 07:04:51 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar.php on line 6
+[27-Sep-2025 07:04:51 America/Santiago] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/ctchalom/public_html/enviar.php on line 8
+[27-Sep-2025 22:08:27 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar.php on line 3
+[27-Sep-2025 22:08:27 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar.php on line 4
+[27-Sep-2025 22:08:27 America/Santiago] PHP Warning:  Undefined array key "asunto" in /home/ctchalom/public_html/enviar.php on line 5
+[27-Sep-2025 22:08:27 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar.php on line 6
+[27-Sep-2025 22:08:27 America/Santiago] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/ctchalom/public_html/enviar.php on line 8
+[01-Oct-2025 15:00:44 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar2.php on line 3
+[01-Oct-2025 15:00:44 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar2.php on line 4
+[01-Oct-2025 15:00:44 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar2.php on line 5
+[01-Oct-2025 15:00:44 America/Santiago] PHP Fatal error:  Uncaught ArgumentCountError: mail() expects at least 3 arguments, 2 given in /home/ctchalom/public_html/enviar2.php:7
+Stack trace:
+#0 /home/ctchalom/public_html/enviar2.php(7): mail('pfgallardo1987@...', '\nNombre: \n\nCorr...')
+#1 {main}
+  thrown in /home/ctchalom/public_html/enviar2.php on line 7
+[09-Oct-2025 23:18:08 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar2.php on line 3
+[09-Oct-2025 23:18:08 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar2.php on line 4
+[09-Oct-2025 23:18:08 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar2.php on line 5
+[09-Oct-2025 23:18:08 America/Santiago] PHP Fatal error:  Uncaught ArgumentCountError: mail() expects at least 3 arguments, 2 given in /home/ctchalom/public_html/enviar2.php:7
+Stack trace:
+#0 /home/ctchalom/public_html/enviar2.php(7): mail('pfgallardo1987@...', '\nNombre: \n\nCorr...')
+#1 {main}
+  thrown in /home/ctchalom/public_html/enviar2.php on line 7
+[16-Oct-2025 12:29:11 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar.php on line 3
+[16-Oct-2025 12:29:11 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar.php on line 4
+[16-Oct-2025 12:29:11 America/Santiago] PHP Warning:  Undefined array key "asunto" in /home/ctchalom/public_html/enviar.php on line 5
+[16-Oct-2025 12:29:11 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar.php on line 6
+[16-Oct-2025 12:29:11 America/Santiago] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/ctchalom/public_html/enviar.php on line 8
+[23-Oct-2025 22:07:57 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar2.php on line 3
+[23-Oct-2025 22:07:57 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar2.php on line 4
+[23-Oct-2025 22:07:57 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar2.php on line 5
+[23-Oct-2025 22:07:57 America/Santiago] PHP Fatal error:  Uncaught ArgumentCountError: mail() expects at least 3 arguments, 2 given in /home/ctchalom/public_html/enviar2.php:7
+Stack trace:
+#0 /home/ctchalom/public_html/enviar2.php(7): mail('pfgallardo1987@...', '\nNombre: \n\nCorr...')
+#1 {main}
+  thrown in /home/ctchalom/public_html/enviar2.php on line 7
+[23-Oct-2025 22:08:05 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar2.php on line 3
+[23-Oct-2025 22:08:05 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar2.php on line 4
+[23-Oct-2025 22:08:05 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar2.php on line 5
+[23-Oct-2025 22:08:05 America/Santiago] PHP Fatal error:  Uncaught ArgumentCountError: mail() expects at least 3 arguments, 2 given in /home/ctchalom/public_html/enviar2.php:7
+Stack trace:
+#0 /home/ctchalom/public_html/enviar2.php(7): mail('pfgallardo1987@...', '\nNombre: \n\nCorr...')
+#1 {main}
+  thrown in /home/ctchalom/public_html/enviar2.php on line 7
+[30-Oct-2025 03:26:33 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar.php on line 3
+[30-Oct-2025 03:26:33 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar.php on line 4
+[30-Oct-2025 03:26:33 America/Santiago] PHP Warning:  Undefined array key "asunto" in /home/ctchalom/public_html/enviar.php on line 5
+[30-Oct-2025 03:26:33 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar.php on line 6
+[30-Oct-2025 03:26:33 America/Santiago] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/ctchalom/public_html/enviar.php on line 8
+[30-Oct-2025 07:27:45 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar.php on line 3
+[30-Oct-2025 07:27:45 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar.php on line 4
+[30-Oct-2025 07:27:45 America/Santiago] PHP Warning:  Undefined array key "asunto" in /home/ctchalom/public_html/enviar.php on line 5
+[30-Oct-2025 07:27:45 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar.php on line 6
+[30-Oct-2025 07:27:45 America/Santiago] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/ctchalom/public_html/enviar.php on line 8
+[02-Nov-2025 18:50:49 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar.php on line 3
+[02-Nov-2025 18:50:49 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar.php on line 4
+[02-Nov-2025 18:50:49 America/Santiago] PHP Warning:  Undefined array key "asunto" in /home/ctchalom/public_html/enviar.php on line 5
+[02-Nov-2025 18:50:49 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar.php on line 6
+[02-Nov-2025 18:50:49 America/Santiago] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/ctchalom/public_html/enviar.php on line 8
+[03-Nov-2025 01:04:25 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar.php on line 3
+[03-Nov-2025 01:04:25 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar.php on line 4
+[03-Nov-2025 01:04:25 America/Santiago] PHP Warning:  Undefined array key "asunto" in /home/ctchalom/public_html/enviar.php on line 5
+[03-Nov-2025 01:04:25 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar.php on line 6
+[03-Nov-2025 01:04:25 America/Santiago] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/ctchalom/public_html/enviar.php on line 8
+[03-Nov-2025 12:14:34 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar.php on line 3
+[03-Nov-2025 12:14:34 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar.php on line 4
+[03-Nov-2025 12:14:34 America/Santiago] PHP Warning:  Undefined array key "asunto" in /home/ctchalom/public_html/enviar.php on line 5
+[03-Nov-2025 12:14:34 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar.php on line 6
+[03-Nov-2025 12:14:34 America/Santiago] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/ctchalom/public_html/enviar.php on line 8
+[03-Nov-2025 18:07:50 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar.php on line 3
+[03-Nov-2025 18:07:50 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar.php on line 4
+[03-Nov-2025 18:07:50 America/Santiago] PHP Warning:  Undefined array key "asunto" in /home/ctchalom/public_html/enviar.php on line 5
+[03-Nov-2025 18:07:50 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar.php on line 6
+[03-Nov-2025 18:07:50 America/Santiago] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/ctchalom/public_html/enviar.php on line 8
+[03-Nov-2025 23:54:48 America/Santiago] PHP Warning:  Undefined array key "nombre" in /home/ctchalom/public_html/enviar.php on line 3
+[03-Nov-2025 23:54:48 America/Santiago] PHP Warning:  Undefined array key "correo" in /home/ctchalom/public_html/enviar.php on line 4
+[03-Nov-2025 23:54:48 America/Santiago] PHP Warning:  Undefined array key "asunto" in /home/ctchalom/public_html/enviar.php on line 5
+[03-Nov-2025 23:54:48 America/Santiago] PHP Warning:  Undefined array key "mensaje" in /home/ctchalom/public_html/enviar.php on line 6
+[03-Nov-2025 23:54:48 America/Santiago] PHP Deprecated:  mail(): Passing null to parameter #2 ($subject) of type string is deprecated in /home/ctchalom/public_html/enviar.php on line 8
